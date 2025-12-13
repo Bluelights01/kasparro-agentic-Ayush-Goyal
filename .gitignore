@@ -1,0 +1,23 @@
+# --- Security (NEVER COMMIT THESE) ---
+.env
+.env.local
+api_keys.txt
+
+# --- Virtual Environment (Yours) ---
+myvenv/
+venv/
+env/
+
+# --- Python Junk ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- IDE Settings ---
+.vscode/
+.idea/
+.DS_Store
+
+# --- Generated Output (Optional) ---
+# data/output/
